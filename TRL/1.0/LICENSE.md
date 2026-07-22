@@ -2,7 +2,7 @@
 
 Version 1.0
 
-Copyright (c) 2026 TraceWeave Co., Ltd. All rights reserved.
+Copyright (c) 2026 Traceweave Co., Ltd. All rights reserved.
 
 ## 1. Scope
 
@@ -12,11 +12,11 @@ documentation, configuration files, APIs, SDKs, scripts, examples, binaries,
 specifications, and other materials in the repository in which this License is
 included or referenced (collectively, the **"Repository Materials"**).
 
-In this License, **"TraceWeave"** means TraceWeave Co., Ltd., and an
-**"Applicable Agreement"** means a separate written agreement that expressly
-governs the Repository Materials and is executed by an authorized
-representative of TraceWeave and the person or entity receiving access to the
-Repository Materials.
+In this License, **"TraceWeave"** means Traceweave Co., Ltd. (주식회사
+트레이스위브), and an **"Applicable Agreement"** means a separate written
+agreement that expressly governs the Repository Materials and is executed by
+an authorized representative of TraceWeave and the person or entity receiving
+access to the Repository Materials.
 
 ## 2. Ownership and reservation of rights
 
@@ -119,7 +119,7 @@ in effect.
 
 ## 12. Contact
 
-TraceWeave Co., Ltd.
+Traceweave Co., Ltd. (주식회사 트레이스위브)
 
 Email: [contact@traceweave.net](mailto:contact@traceweave.net)
 

@@ -6,7 +6,7 @@ Copy the complete TRL 1.0 text into the repository root as `LICENSE`.
 ```markdown
 ## Access and license
 
-This repository contains proprietary materials delivered by TraceWeave Co.,
+This repository contains proprietary materials delivered by Traceweave Co.,
 Ltd. to [Customer legal name] under [agreement name and effective date].
 
 The materials are subject to the TraceWeave Repository License (TRL) Version

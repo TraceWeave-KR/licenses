@@ -1,7 +1,7 @@
 # TraceWeave licenses
 
 This repository is the canonical source for licensing documents published by
-TraceWeave Co., Ltd.
+Traceweave Co., Ltd. (주식회사 트레이스위브).
 
 ## Current license
 

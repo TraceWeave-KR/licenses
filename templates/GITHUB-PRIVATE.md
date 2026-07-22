@@ -6,11 +6,11 @@ Copy the complete TRL 1.0 text into the repository root as `LICENSE`.
 ```markdown
 ## License
 
-Copyright (c) 2026 TraceWeave Co., Ltd. All rights reserved.
+Copyright (c) 2026 Traceweave Co., Ltd. All rights reserved.
 
 This repository is proprietary and subject to the TraceWeave Repository
 License (TRL) Version 1.0. Your rights to access and use these materials are
-governed by the applicable written agreement with TraceWeave Co., Ltd.
+governed by the applicable written agreement with Traceweave Co., Ltd.
 
 See [LICENSE](LICENSE) for the complete terms. Licensing questions may be sent
 to contact@traceweave.net.
